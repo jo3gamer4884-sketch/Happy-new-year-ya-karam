@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>For you ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Italianno&family=Great+Vibes&family=Dancing+Script:wght@600&family=Instrument+Serif&family=League+Spartan:wght@700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><style>.note{position:fixed;left:50%;top:24px;translate:-50% -150%;opacity:0;visibility:hidden;z-index:10;width:max-content;max-width:90vw;padding:14px 26px;border-radius:30px;background:#fdf3ea;color:#5a1a10;font-size:20px;box-shadow:0 8px 30px #0008,0 0 24px #ff9aa877;transition:.5s}.note.show{translate:-50% 0;opacity:1;visibility:visible}</style>
+</head><body class="locked">
+<div id="gate"><form class="card"><h1 data-t="gateTitle"></h1><p>for <span data-t="herName"></span></p><input type="password" id="pw" placeholder="password" aria-label="Password"><button class="btn">unlock ♡</button><small id="err" role="alert"></small></form></div>
+<main>
+<section id="count"><h2 class="ital" data-t="countTitle"></h2><div id="timer"></div><h3 data-t="countSub"></h3><button class="btn open" data-t="countButton"></button></section>
+<div id="rest">
+<section id="greet"><div class="bg" data-bg="greet"></div><h2 data-t="greeting"></h2><button class="btn next">Next</button></section>
+<section id="letter"><div class="pair r"><figure class="pol" data-img="letter0"></figure><figure class="pol" data-img="letter1"></figure><i class="d a">🥂</i><i class="d b">🎉</i></div><div id="text"></div><button class="btn next r">Next</button></section>
+<section id="moments"><h2 class="serif r" data-t="momentsTitle"></h2><em class="r" data-t="momentsSub"></em><div class="row films" data-row="moments"></div><p class="r" data-t="momentsText"></p><button class="btn next r">Next</button></section>
+<section id="more"><h2 class="serif r" data-t="moreTitle"></h2><em class="r" data-t="moreSub"></em><div class="row pols" data-row="more"></div><p class="r" data-t="moreText"></p><button class="btn next r">Next</button></section>
+<section id="wish"><h2 class="hand r" data-t="wishTitle"></h2><div class="grid"><svg id="bouquet" class="r" viewBox="0 0 200 320" aria-label="Tulip bouquet"></svg></div><button class="btn next r">Next</button></section>
+<section id="song"><div class="stage r"><h2 class="hand" data-t="songTitle"></h2><i class="d bow">🎀</i>
+<div class="frame"><b data-t="songName"></b><div class="disc">♫</div><div class="ctl"><button class="play" aria-label="Play or pause">▶</button><span id="now">0:00</span><input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Progress"><span id="dur">0:00</span></div><div class="ctl"><button id="mute" aria-label="Mute">🔊</button><input id="vol" type="range" min="0" max="1" value="0.8" step="0.01" aria-label="Volume"></div><small id="msg" role="status"></small></div>
+<figure class="pol side" data-img="song"></figure><i class="d st">⭐</i></div><button class="btn next r">Next</button></section>
+<section id="end"><div class="final r"><figure data-img="final"></figure><i class="d burst"></i><i class="d flw">💐</i><i class="d ted">🧸</i></div><div class="stay r"><b class="bloom"></b><h2>Stay with me 2027</h2><b class="bloom"></b><div class="hearts" aria-hidden="true"><i style="left:4%;--d:0s;font-size:18px">♥</i><i style="left:16%;--d:2.1s;font-size:12px">♥</i><i style="left:30%;--d:4s;font-size:15px">♥</i><i style="left:68%;--d:1s;font-size:14px">♥</i><i style="left:82%;--d:3.2s;font-size:19px">♥</i><i style="left:95%;--d:5s;font-size:12px">♥</i></div></div></section>
+</div></main>
+<button id="float" class="play" aria-label="Play or pause music">♪</button><div id="toast" role="status"></div>
+<audio id="audio" preload="metadata"></audio><script src="script.js"></script>
+<script>
+// keep the surprise locked until the countdown reaches zero; show a notification if tapped early
+const openBtn = $(".open"), openNow = openBtn.onclick, note = document.createElement("div");
+note.setAttribute("role", "status");
+note.style.cssText = "position:fixed;left:50%;top:24px;translate:-50% 0;z-index:8;width:max-content;max-width:90vw;padding:14px 24px;border-radius:30px;background:#fdf3ea;color:#5a1a10;font-size:18px;box-shadow:0 0 30px #ff9aa8aa;opacity:0;visibility:hidden;transition:.5s";
+document.body.append(note);
+let hide;
+openBtn.onclick = () => {
+  if (Date.now() >= new Date(CONFIG.countdownTarget)) return openNow();
+  note.textContent = "Not yet ya ro7y.. wait for 2027 ♡";
+  note.style.opacity = 1; note.style.visibility = "visible";
+  clearTimeout(hide); hide = setTimeout(() => { note.style.opacity = 0; note.style.visibility = "hidden"; }, 3000);
+};
+</script></body></html>

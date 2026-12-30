@@ -1,0 +1,58 @@
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:#470c03;color:#fdf3ea;font-family:"Times New Roman",Tinos,serif;text-align:center;overflow-x:hidden}.locked{overflow:hidden;height:100vh}
+section{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:48px 16px;position:relative;overflow:hidden}
+p{max-width:680px;line-height:1.35;font-size:clamp(14px,1.6vw,19px)}
+#gate{position:fixed;inset:0;z-index:9;display:grid;place-items:center;background:#470c03;transition:opacity 1.2s,visibility 1.2s}#gate.gone{opacity:0;visibility:hidden}
+.card{display:flex;flex-direction:column;gap:14px;width:min(340px,90vw);padding:32px 24px;border:1px solid #fdf3ea55;border-radius:18px;box-shadow:0 0 60px #ff9a5533}
+h1{font:400 3rem Italianno,cursive}input[type=password]{padding:12px;border-radius:30px;border:0;text-align:center;font-size:16px;background:#fdf3ea}
+.btn{background:#fdf3eacc;color:#5a1a10;border:0;border-radius:20px;padding:6px 24px;font:italic 15px "Times New Roman",serif;cursor:pointer;transition:.3s}.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 0 20px #ffd9a066}
+#count{background:radial-gradient(#a0291c,#86190f);transition:opacity .9s}#count.fade{opacity:0}
+#count::before{content:"";position:absolute;inset:0;opacity:.25;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.04' numOctaves='5'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+#count>*{position:relative}.ital{font:400 clamp(40px,6vw,76px) Italianno,cursive}
+#timer{display:flex;align-items:flex-start;font-size:clamp(40px,8vw,100px);line-height:1}#timer div{min-width:1.4em}#timer small{display:block;font-size:clamp(11px,1.3vw,17px);margin-top:14px}
+h3{font:700 clamp(15px,2vw,24px) "League Spartan",sans-serif}#count .btn{padding:12px 20px}
+#rest{display:none}.open-all #rest{display:block;animation:in 1.8s}@keyframes in{from{opacity:0}}
+.bg{position:absolute;inset:-5%;background:center/cover;filter:sepia(.7) saturate(1.8) brightness(.45);animation:zoom 18s ease-in-out infinite alternate}@keyframes zoom{to{transform:scale(1.09)}}
+#greet h2{position:relative;font:400 clamp(46px,8vw,104px)/1.05 "Great Vibes",cursive;white-space:pre-line;text-shadow:0 0 24px #ffcf8a88;animation:in 3s}#greet .btn{position:absolute;bottom:5vh}
+.spark{position:fixed;width:4px;height:4px;border-radius:50%;background:#ffe2b0;box-shadow:0 0 9px 2px #ffb460;pointer-events:none;animation:tw 4s infinite;z-index:2}@keyframes tw{0%,100%{opacity:0}50%{opacity:.8;transform:translateY(-18px)}}
+figure{rotate:var(--r,0deg);transition:scale .3s;animation:fl 6s ease-in-out infinite}figure:hover{scale:1.05;z-index:3}@keyframes fl{50%{translate:0 -7px}}
+figure img{display:block;width:100%;aspect-ratio:var(--ar,3/4);object-fit:cover}figcaption{font:15px "Patrick Hand",cursive;color:#5a1a10;padding-top:5px}
+.pol{background:#fbf7ee;padding:7px 7px 10px;box-shadow:0 8px 20px #0007}
+.pair{display:flex;position:relative}.pair .pol{width:min(170px,38vw)}.d{position:absolute;font-style:normal;font-size:56px;z-index:3;filter:drop-shadow(0 0 2px #fff);animation:fl 5s infinite}.a{left:-35px;bottom:-10px}.b{right:-30px;bottom:-15px}
+#text p{margin:0 auto 20px}
+.serif{font:400 clamp(30px,4vw,48px) "Instrument Serif",serif;margin-bottom:-20px}
+.row{display:flex;justify-content:center;width:min(820px,100%)}.films figure{flex:1;background:#0d0806;padding:13px 6px;--ar:4/3;margin:0 -3px}.films figcaption{color:#f3c98a}.pols figure{flex:1;margin:0 -5px}
+.hand{font:600 clamp(34px,5vw,62px) "Dancing Script",cursive}
+.grid{display:grid;grid-template-columns:1fr minmax(90px,220px) 1fr;grid-auto-flow:row dense;gap:28px 16px;align-items:center;width:min(880px,100%)}#bouquet{grid-column:2;grid-row:1/span 4;width:100%}
+.wish{font:clamp(13px,1.5vw,18px) "Patrick Hand",cursive}.wish span{background:#fff;color:#7a1208;box-decoration-break:clone;padding:0 3px}.wish.L{grid-column:1}.wish.R{grid-column:3}
+.stage{position:relative;width:min(440px,84vw)}.stage h2{text-align:left;margin:0 0 -18px 10px;position:relative;z-index:2;font-size:clamp(54px,8vw,88px)}
+.frame{background:#80150b;border:2px solid #f6d9c8;border-radius:18px;padding:30px 24px 16px;box-shadow:0 0 34px #ff8a6a55}
+.disc{width:130px;height:130px;margin:14px auto;border-radius:50%;display:grid;place-items:center;font-size:40px;background:repeating-radial-gradient(#140806 0 3px,#2b1410 4px 6px)}.on .disc{animation:spin 5s linear infinite}@keyframes spin{to{rotate:360deg}}
+.ctl{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px;font-size:13px}.ctl button,#float{background:#fdf3ea;color:#5a1a10;border:0;border-radius:50%;width:34px;height:34px;cursor:pointer;flex:none}input[type=range]{accent-color:#fdf3ea;min-width:0;flex:1;max-width:220px}
+.side{position:absolute;right:-30px;bottom:-35px;width:120px;--r:9deg}.bow{left:-28px;top:80px}.st{right:40px;bottom:-60px;font-size:36px;filter:grayscale(1)}#song .next{margin-top:40px}
+.final{position:relative;width:min(380px,76vw)}.final figure{--r:-4deg;border:3px solid #fbf7ee}
+.burst{width:120px;height:120px;top:-55px;right:-55px;background:#fff;clip-path:polygon(50% 0,56% 38%,88% 10%,64% 45%,100% 52%,62% 57%,80% 92%,52% 63%,35% 100%,42% 60%,5% 70%,38% 50%,8% 20%,45% 40%)}.flw{left:-45px;bottom:-20px;font-size:90px}.ted{right:-35px;bottom:-25px;font-size:90px}
+.deco{position:absolute;pointer-events:none;font-size:30px;animation:tw 5s infinite}.fw{width:110px;fill:none;stroke:#f5c58f;stroke-width:1.5;stroke-dasharray:2 5}
+.r{opacity:0;transform:translateY(24px);transition:opacity 1.2s,transform 1.2s}.r.in{opacity:1;transform:none}
+#float{position:fixed;right:14px;bottom:14px;z-index:8;width:44px;height:44px;box-shadow:0 0 16px #ffb46077}.locked #float{display:none}
+#toast{position:fixed;right:14px;bottom:66px;z-index:8;background:#fdf3ea;color:#5a1a10;padding:8px 12px;border-radius:12px;max-width:250px;font-size:14px}#toast:empty{display:none}
+@media(max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:12px}#bouquet{grid-column:1/-1;grid-row:auto;width:150px;margin:auto}.wish.L{grid-column:1}.wish.R{grid-column:2}.pols{flex-wrap:wrap}.pols figure{flex:0 0 46%;margin:4px 0}.a{left:-22px}.b{right:-18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+figure video,.novid{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#000}.novid{display:grid;place-items:center;background:#b98b70;font-size:14px;word-break:break-all}
+@media(max-width:600px){.films{flex-direction:column;align-items:center;gap:12px}.films figure{flex:none;width:88%}}
+/* greeting: whole photo, blurred fill around it */
+.bg{filter:none}.bg::before,.bg::after{content:"";position:absolute;background-image:inherit;background-position:center;background-repeat:no-repeat}
+.bg::before{inset:0;background-size:cover;filter:blur(20px) sepia(.6) brightness(.4)}.bg::after{inset:5%;background-size:contain;filter:sepia(.3) brightness(.65)}
+/* letter: text only, Arabic right-to-left */
+#letter .pair{display:none}#text p:not(:first-child){direction:rtl}
+/* ending line under the last photo */
+#end p::before{content:"Stay with me 2027";display:block;font:400 clamp(48px,7vw,92px)/1.1 "Great Vibes",cursive;margin-top:20px;animation:glow 3s ease-in-out infinite}
+#end p::after{content:"🌹 ✨ 💌 ✨ 🌹";display:block;margin-top:10px;font-size:26px;letter-spacing:6px;animation:fl 4s ease-in-out infinite}
+@keyframes glow{0%,100%{text-shadow:0 0 10px #ffb08066}50%{text-shadow:0 0 26px #ffc99acc,0 0 50px #ff7a7a66}}
+/* ending: Stay with me 2027 */
+#end .final{width:min(380px,70vw,46vh)}
+.stay{position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,24px);margin-top:16px;width:min(820px,100%)}
+.stay h2{font:400 clamp(34px,6vw,76px)/1.3 "Great Vibes",cursive;text-shadow:0 0 18px #ff9aa8aa;animation:glow 3s ease-in-out infinite}@keyframes glow{50%{text-shadow:0 0 32px #ff9aa8}}
+.bloom{flex:none;width:clamp(38px,6vw,70px);aspect-ratio:1;border-radius:50%;animation:spin 18s linear infinite;background:
+radial-gradient(circle,#ffd98a 0 13%,transparent 14%),radial-gradient(circle at 50% 22%,#f4a7b3 0 22%,transparent 23%),radial-gradient(circle at 77% 41%,#ee8fa0 0 22%,transparent 23%),radial-gradient(circle at 67% 73%,#f4a7b3 0 22%,transparent 23%),radial-gradient(circle at 33% 73%,#ee8fa0 0 22%,transparent 23%),radial-gradient(circle at 23% 41%,#f4a7b3 0 22%,transparent 23%)}
+.hearts{position:absolute;inset:0;pointer-events:none}.hearts i{position:absolute;bottom:0;color:#f4a7b3;font-style:normal;opacity:0;animation:rise 6s var(--d) ease-in infinite}@keyframes rise{20%{opacity:.9}100%{translate:0 -130px;opacity:0}}
