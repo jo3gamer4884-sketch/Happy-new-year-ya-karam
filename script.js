@@ -1,6 +1,6 @@
 /* ========== EDIT EVERYTHING HERE ========== */
 const CONFIG = {
-  password: "بحبكككككككككككككك",              // <-- WEBSITE PASSWORD
+  password: "بحبككككككككككككككك",              // <-- WEBSITE PASSWORD
   herName: "Koktyyyy", nickname: "Karomtsy", myName: "Koktk",
   anniversary: "December 4, 2026]",
   countdownTarget: "2027-01-01T00:00:00",   // visitor's local time
