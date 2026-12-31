@@ -3,7 +3,7 @@ const CONFIG = {
   password: "بحبككككككككككككككك",              // <-- WEBSITE PASSWORD
   herName: "Kermina", nickname: "Karomtsy", myName: "Kero",
   anniversary: "December 4, 2026",
-countdownTarget: "2026-01-01T00:00:00",
+countdownTarget: "2027-01-01T00:00:00",
   song: "music/song.mp3", songName: "We malo",
   gateTitle: "a little something", countTitle: "countdown ’til new year",
   countSub: "miles apart, but counting down together", countButton: "open your new year surprise ♡",
